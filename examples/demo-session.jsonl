@@ -1,0 +1,2 @@
+{"type": "user", "timestamp": "2026-11-01T10:00:00Z", "message": {"role": "user", "content": "fix the flaky retry test"}}
+{"type": "assistant", "timestamp": "2026-11-01T10:01:00Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "The retry used a fixed sleep; switched to exponential backoff with jitter."}]}}
